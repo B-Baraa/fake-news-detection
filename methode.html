@@ -1,0 +1,11 @@
+<section id="methode">
+<h2>Méthodologie</h2>
+<div class="row">
+<div class="card"><h3>1. Nettoyage</h3><p>Signatures de source, liens, minuscules, mots vides, lemmatisation.</p></div>
+<div class="card"><h3>2. TF-IDF</h3><p>Unigrammes et bigrammes, 50 000 termes au maximum.</p></div>
+<div class="card"><h3>3. Modèles</h3><p>Naive Bayes multinomial et SVM linéaire calibré.</p></div>
+<div class="card"><h3>4. Évaluation</h3><p>Test 20 %, matrice de confusion, robustesse.</p></div>
+</div>
+<p class="lead">Découpage stratifié : 30 915 articles d’entraînement, 7 729 de test.</p>
+<p>Validation croisée à 5 plis sur l’entraînement : alpha = 0,1 pour Naive Bayes, C = 1 pour le SVM.</p>
+</section>

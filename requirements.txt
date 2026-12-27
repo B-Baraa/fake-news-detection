@@ -1,0 +1,8 @@
+# Python 3.10 à 3.13
+# scikit-learn doit être la même version que celle qui a créé modele_fake_news.joblib
+scikit-learn==1.6.1
+numpy>=2.0
+scipy
+joblib
+nltk
+gradio

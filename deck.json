@@ -1,0 +1,4 @@
+{"v":5,"createdOnFiles":{"v":1,"at":"2026-12-26T18:03:54Z"},"lists":"css","format":{"v":1,"shared":["project/deck.css"]},"title":"Détection des Fake News – Présentation orale",
+"order":["cover","probleme","dataset","fuite","methode","resultats","interpretation","demo","limites"],
+"sections":{"a":{"description":"Contexte et données","start":"cover"},"b":{"description":"Méthode et résultats","start":"methode"},"c":{"description":"Démonstration et limites","start":"demo"}},
+"faces":{"source-serif-4":{"family":"Source Serif 4","href":"https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400..700&display=swap"},"inter":{"family":"Inter","href":"https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap"}},"designSystems":[]}
